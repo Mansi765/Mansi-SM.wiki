@@ -1,4 +1,4 @@
-Welcome to the Mansi-SM wiki!
+
 sl.no|name|usn
 -----|----|---
 1|jhdjsb|64641
